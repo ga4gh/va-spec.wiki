@@ -1,11 +1,11 @@
 Initial modeling work will focus on defining the structured elements required to capture the semantics of primary statements for each VA Statement type (subject, predicate, descriptor, qualifier(s)). For each VA type, the following tasks will be completed:
 
-1. **Review Existing Requirements:** See notes in data examples here and requirements doc here, and any relevant Github issues
-2. **Draft Definition and Scope:** Create definition for the VA type, and clearly demarcate its scope (i.e. describe/enumerate the types of primary statements that it can hold)
-3. **Model Primary Statement:** Define subject, predicate, descriptor, qualifier (S, P, D, Q) in the [modeling spreadsheet]( https://docs.google.com/spreadsheets/d/1zQU-Yv7gB7IHKIOVsTh-74BwdtgB9KQpKcWkSHZOa-Q/edit#gid=1545870976)
+1. **Review Existing Requirements:** See notes in data examples here and requirements doc here, and any relevant Github issues.
+2. **Draft Definition and Scope:** Create definition for the VA type, and clearly demarcate its scope (i.e. describe/enumerate the types of primary statements that it can hold).
+3. **Model Primary Statement:** Define subject, predicate, descriptor, qualifier (S, P, D, Q) in the modeling spreadsheet [here](https://docs.google.com/spreadsheets/d/1zQU-Yv7gB7IHKIOVsTh-74BwdtgB9KQpKcWkSHZOa-Q/edit#gid=1545870976).
 4. **Identify Domain Entities:** Discuss/document modeling requirements and considerations for 'domain entities' required to fill D or Q slots. 
 5. **Consider Value Sets:** Where should we bind P, D, or Q elements/attributes to a controlled set of values, and what might we use as the value sets?  Just note ideas and considerations at this stage - can revisit to formally define value set later after we decide how these will be technically implemented, and can do more requirements analysis into the content that should go into the value set.
-6. **Draft Data Examples:** Create yaml examples of diverse, representative use cases
+6. **Draft Data Examples:** Create yaml examples of diverse, representative use cases.
 7. **Consider Evidence and Provenance:** Consider modeling requirements here, but punt on formal modeling for now.
 
 ----------
